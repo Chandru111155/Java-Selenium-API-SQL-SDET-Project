@@ -1,0 +1,22 @@
+{
+  "testUsers": [
+    {
+      "firstName": "Atlas",
+      "lastName": "Prime",
+      "password": "Password123",
+      "emailPrefix": "atlas.prime"
+    }
+  ],
+  "product": {
+    "searchQuery": "Computing and Internet",
+    "expectedPrice": "25.00"
+  },
+  "placeOrder": [
+    {
+    "city": "Helalla City",
+    "address1": "Helakkagalla Address",
+      "zipPostalCode": "560001",
+      "phNum": "9876543210"
+    }
+  ]
+}
